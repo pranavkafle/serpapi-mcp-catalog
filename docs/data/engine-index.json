@@ -5,6 +5,7 @@
     "amazon_autocomplete",
     "amazon_fresh",
     "amazon_pharmacy",
+    "amazon_pharmacy_product",
     "amazon_product",
     "amazon_profile",
     "amazon_promotion",
