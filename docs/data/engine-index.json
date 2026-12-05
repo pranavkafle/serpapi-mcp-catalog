@@ -1,5 +1,6 @@
 {
   "engines": [
+    "advance_auto_parts",
     "airbnb",
     "amazon",
     "amazon_autocomplete",
@@ -147,6 +148,7 @@
     "indeed_jobs",
     "instagram_popular",
     "instagram_profile",
+    "linkedin_ad_library",
     "meta_ad_library",
     "napa",
     "naver",
@@ -159,6 +161,8 @@
     "oreilly_auto_parts",
     "oreilly_auto_parts_product",
     "pinterest",
+    "realtor",
+    "realtor_property",
     "search_index",
     "target",
     "target_product",
