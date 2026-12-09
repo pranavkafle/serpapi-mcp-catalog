@@ -462,11 +462,11 @@
     },
     "outbound_date": {
       "required": true,
-      "description": "Parameter defines the outbound date, up to 1 year ahead. The format is YYYY-MM-DD (e.g., `2027-01-08`).",
+      "description": "Parameter defines the outbound date, up to 1 year ahead. The format is YYYY-MM-DD (e.g., `2027-01-09`).",
       "group": "dates_and_passengers"
     },
     "return_date": {
-      "description": "Parameter defines the return date of a round trip, up to 1 year ahead. The format is YYYY-MM-DD (e.g., `2027-01-15`). Without it, the search is for one-way flights.",
+      "description": "Parameter defines the return date of a round trip, up to 1 year ahead. The format is YYYY-MM-DD (e.g., `2027-01-16`). Without it, the search is for one-way flights.",
       "group": "dates_and_passengers"
     },
     "adults": {
