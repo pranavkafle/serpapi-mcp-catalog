@@ -37,11 +37,11 @@
       "group": "localization"
     },
     "check_in_date": {
-      "description": "Parameter defines the check-in date. The format is YYYY-MM-DD (e.g., `2027-01-09`). It must be used together with check_out_date. When dates aren't set, Vrbo prices each property for dates it suggests, and finds far fewer properties.",
+      "description": "Parameter defines the check-in date. The format is YYYY-MM-DD (e.g., `2027-01-10`). It must be used together with check_out_date. When dates aren't set, Vrbo prices each property for dates it suggests, and finds far fewer properties.",
       "group": "dates_and_guests"
     },
     "check_out_date": {
-      "description": "Parameter defines the check-out date. The format is YYYY-MM-DD (e.g., `2027-01-12`). It must be used together with check_in_date, and be later than it.",
+      "description": "Parameter defines the check-out date. The format is YYYY-MM-DD (e.g., `2027-01-13`). It must be used together with check_in_date, and be later than it.",
       "group": "dates_and_guests"
     },
     "adults": {

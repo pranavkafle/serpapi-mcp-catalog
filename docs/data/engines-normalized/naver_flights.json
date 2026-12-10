@@ -29,11 +29,11 @@
       "group": "advanced_naver_flights_parameters"
     },
     "outbound_date": {
-      "description": "Parameter defines the outbound date. The format is YYYY-MM-DD (e.g., `2027-01-09`). Parameter is required when type is `1` (Round trip) or `2` (One way). Parameter can't be used when type is `3` (Multi-city). Use `date` inside multi_city_json instead.",
+      "description": "Parameter defines the outbound date. The format is YYYY-MM-DD (e.g., `2027-01-10`). Parameter is required when type is `1` (Round trip) or `2` (One way). Parameter can't be used when type is `3` (Multi-city). Use `date` inside multi_city_json instead.",
       "group": "advanced_naver_flights_parameters"
     },
     "return_date": {
-      "description": "Parameter defines the return date. The format is YYYY-MM-DD (e.g., `2027-01-14`). Parameter is required when type is `1` (Round trip). Parameter can't be used when type is `2` (One way) or `3` (Multi-city).",
+      "description": "Parameter defines the return date. The format is YYYY-MM-DD (e.g., `2027-01-15`). Parameter is required when type is `1` (Round trip). Parameter can't be used when type is `2` (One way) or `3` (Multi-city).",
       "group": "advanced_naver_flights_parameters"
     },
     "travel_class": {
@@ -60,7 +60,7 @@
       "group": "advanced_naver_flights_parameters"
     },
     "multi_city_json": {
-      "description": "Parameter defines the flights of a multi-city trip. It's a JSON array of 2 to 4 flights, each with: `departure_id` - Departure airport or city, in the format of departure_id. `arrival_id` - Arrival airport or city, in the format of arrival_id. `date` - Date of the flight, in the format of outbound_date. Example: `[{\"departure_id\":\"ICN\",\"arrival_id\":\"NRT\",\"date\":\"2027-01-09\"},{\"departure_id\":\"NRT\",\"arrival_id\":\"HKG\",\"date\":\"2027-01-13\"},{\"departure_id\":\"HKG\",\"arrival_id\":\"ICN\",\"date\":\"2027-01-17\"}]` Naver Flights only searches multi-city trips of international flights: each flight needs an airport outside South Korea.",
+      "description": "Parameter defines the flights of a multi-city trip. It's a JSON array of 2 to 4 flights, each with: `departure_id` - Departure airport or city, in the format of departure_id. `arrival_id` - Arrival airport or city, in the format of arrival_id. `date` - Date of the flight, in the format of outbound_date. Example: `[{\"departure_id\":\"ICN\",\"arrival_id\":\"NRT\",\"date\":\"2027-01-10\"},{\"departure_id\":\"NRT\",\"arrival_id\":\"HKG\",\"date\":\"2027-01-14\"},{\"departure_id\":\"HKG\",\"arrival_id\":\"ICN\",\"date\":\"2027-01-18\"}]` Naver Flights only searches multi-city trips of international flights: each flight needs an airport outside South Korea.",
       "group": "advanced_naver_flights_parameters"
     },
     "adults": {

@@ -457,12 +457,12 @@
     },
     "check_in_date": {
       "required": true,
-      "description": "Parameter defines the check-in date. The format is YYYY-MM-DD (e.g., `2027-01-09`).",
+      "description": "Parameter defines the check-in date. The format is YYYY-MM-DD (e.g., `2027-01-10`).",
       "group": "dates_and_guests"
     },
     "check_out_date": {
       "required": true,
-      "description": "Parameter defines the check-out date. The format is YYYY-MM-DD (e.g., `2027-01-11`). It must be later than check_in_date, at most 90 nights after it, and within 2 years from now.",
+      "description": "Parameter defines the check-out date. The format is YYYY-MM-DD (e.g., `2027-01-12`). It must be later than check_in_date, at most 90 nights after it, and within 2 years from now.",
       "group": "dates_and_guests"
     },
     "adults": {
