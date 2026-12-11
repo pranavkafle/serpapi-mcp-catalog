@@ -3,7 +3,7 @@
   "params": {
     "entity_id": {
       "required": true,
-      "description": "Parameter defines the place to search hotels in. It's the ID of a Skyscanner place: a city, a district, an airport, a region, or a country (e.g., `27539733` for Paris, or `27544008` for London). With the ID of a hotel, the hotel comes first, followed by hotels nearby. It's the `entity_id` of Skyscanner's hotel results URLs.",
+      "description": "Parameter defines the place to search hotels in. It's the ID of a Skyscanner place: a city, a district, an airport, a region, or a country (e.g., `27539733` for Paris, or `27544008` for London). With the ID of a hotel, the hotel comes first, followed by hotels nearby. It's the `entity_id` of Skyscanner's hotel results URLs. Find place IDs with the Skyscanner Autocomplete API, with `type=hotels`.",
       "group": "search_query"
     },
     "gl": {
@@ -457,12 +457,12 @@
     },
     "check_in_date": {
       "required": true,
-      "description": "Parameter defines the check-in date. The format is YYYY-MM-DD (e.g., `2027-01-10`).",
+      "description": "Parameter defines the check-in date. The format is YYYY-MM-DD (e.g., `2027-01-11`).",
       "group": "dates_and_guests"
     },
     "check_out_date": {
       "required": true,
-      "description": "Parameter defines the check-out date. The format is YYYY-MM-DD (e.g., `2027-01-12`). It must be later than check_in_date, at most 90 nights after it, and within 2 years from now.",
+      "description": "Parameter defines the check-out date. The format is YYYY-MM-DD (e.g., `2027-01-13`). It must be later than check_in_date, at most 90 nights after it, and within 2 years from now.",
       "group": "dates_and_guests"
     },
     "adults": {

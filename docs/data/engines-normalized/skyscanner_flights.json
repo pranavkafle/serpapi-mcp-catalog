@@ -3,12 +3,12 @@
   "params": {
     "departure_id": {
       "required": true,
-      "description": "Parameter defines the departure airport, city, or country, with its Skyscanner place ID (e.g., `95673577` for San Francisco International Airport, `27544008` for all London airports, or `29475260` for Poland). The place ID is the `entityId` of Skyscanner's place suggestions.",
+      "description": "Parameter defines the departure airport, city, or country, with its Skyscanner place ID (e.g., `95673577` for San Francisco International Airport, `27544008` for all London airports, or `29475260` for Poland). Find place IDs with the Skyscanner Autocomplete API.",
       "group": "search_query"
     },
     "arrival_id": {
       "required": true,
-      "description": "Parameter defines the arrival airport, city, or country, with its Skyscanner place ID (e.g., `95565041` for Paris Charles de Gaulle Airport, `27539733` for all Paris airports, or `29475369` for Spain).",
+      "description": "Parameter defines the arrival airport, city, or country, with its Skyscanner place ID (e.g., `95565041` for Paris Charles de Gaulle Airport, `27539733` for all Paris airports, or `29475369` for Spain). Find place IDs with the Skyscanner Autocomplete API.",
       "group": "search_query"
     },
     "gl": {
@@ -462,11 +462,11 @@
     },
     "outbound_date": {
       "required": true,
-      "description": "Parameter defines the outbound date, up to 1 year ahead. The format is YYYY-MM-DD (e.g., `2027-01-10`).",
+      "description": "Parameter defines the outbound date, up to 1 year ahead. The format is YYYY-MM-DD (e.g., `2027-01-11`).",
       "group": "dates_and_passengers"
     },
     "return_date": {
-      "description": "Parameter defines the return date of a round trip, up to 1 year ahead. The format is YYYY-MM-DD (e.g., `2027-01-17`). Without it, the search is for one-way flights.",
+      "description": "Parameter defines the return date of a round trip, up to 1 year ahead. The format is YYYY-MM-DD (e.g., `2027-01-18`). Without it, the search is for one-way flights.",
       "group": "dates_and_passengers"
     },
     "adults": {
