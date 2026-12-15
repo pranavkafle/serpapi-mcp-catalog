@@ -663,7 +663,7 @@
       "group": "advanced_parameters"
     },
     "date": {
-      "description": "Parameter defines the date of the reservation in the place's time zone. The format is YYYY-MM-DD. e.g. `2026-12-21`. It can't be more than 1 year from now. Defaults to the date suggested by Google Maps. The date used is returned in `search_information`.",
+      "description": "Parameter defines the date of the reservation in the place's time zone. The format is YYYY-MM-DD. e.g. `2026-12-22`. It can't be more than 1 year from now. Defaults to the date suggested by Google Maps. The date used is returned in `search_information`.",
       "group": "advanced_parameters"
     },
     "time": {
@@ -683,10 +683,12 @@
       "group": "serpapi_parameters"
     },
     "async": {
+      "type": "checkbox",
       "description": "Parameter defines the way you want to submit your search to SerpApi. It can be set to `false` (default) to open an HTTP connection and keep it open until you got your search results, or `true` to just submit your search to SerpApi and retrieve them later. In this case, you'll need to use our Searches Archive API to retrieve your results. async and no_cache parameters should not be used together. async should not be used on accounts with Ludicrous Speed enabled.",
       "group": "serpapi_parameters"
     },
     "zero_trace": {
+      "type": "checkbox",
       "description": "Enterprise only. Parameter enables ZeroTrace mode. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
       "group": "serpapi_parameters"
     },

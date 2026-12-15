@@ -8,12 +8,12 @@
     },
     "start_date": {
       "required": true,
-      "description": "Parameter defines the first date of the price calendar. Each date has the best price of a 1-night stay starting that day. The format is YYYY-MM-DD. e.g. `2026-12-15`",
+      "description": "Parameter defines the first date of the price calendar. Each date has the best price of a 1-night stay starting that day. The format is YYYY-MM-DD. e.g. `2026-12-16`",
       "group": "advanced_parameters"
     },
     "end_date": {
       "required": true,
-      "description": "Parameter defines the last date of the price calendar. It can't be more than 3 years from now. The format is YYYY-MM-DD. e.g. `2027-02-12`",
+      "description": "Parameter defines the last date of the price calendar. It can't be more than 3 years from now. The format is YYYY-MM-DD. e.g. `2027-02-13`",
       "group": "advanced_parameters"
     },
     "adults": {
@@ -1023,10 +1023,12 @@
       "group": "serpapi_parameters"
     },
     "async": {
+      "type": "checkbox",
       "description": "Parameter defines the way you want to submit your search to SerpApi. It can be set to `false` (default) to open an HTTP connection and keep it open until you got your search results, or `true` to just submit your search to SerpApi and retrieve them later. In this case, you'll need to use our Searches Archive API to retrieve your results. async and no_cache parameters should not be used together. async should not be used on accounts with Ludicrous Speed enabled.",
       "group": "serpapi_parameters"
     },
     "zero_trace": {
+      "type": "checkbox",
       "description": "Enterprise only. Parameter enables ZeroTrace mode. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
       "group": "serpapi_parameters"
     },
