@@ -7,7 +7,7 @@
       "group": "search_query"
     },
     "start": {
-      "description": "Parameter controls the offset of the organic results. This parameter defaults to 1 (except for the `web`). (e.g. The formula for all searches except the web is `start = (page number * 10) - 9` e.g. Page number 3 ` (3 * 10) - 9 = 21`) The formula for the web will be `start = (page number * 15) - 29` e.g. Page number 3 ` (3 * 15) - 29 = 16`.",
+      "description": "Parameter controls the offset of the organic results. This parameter defaults to 1 (except for the `web`). (e.g. The formula for all searches except the web is `start = (page number * 10) - 9` e.g. Page number 3 ` (3 * 10) - 9 = 21`) The formula for the web will be `start = (page number * 15) - 29` e.g. Page number 3 ` (3 * 15) - 29 = 16`. The formula for the news on mobile and tablet will be `start = (page number * 15) - 14` e.g. Page number 3 ` (3 * 15) - 14 = 31`.",
       "group": "pagination"
     },
     "page": {

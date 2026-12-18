@@ -305,7 +305,7 @@
         "hotels",
         "car_rental"
       ],
-      "description": "Parameter defines the Skyscanner search box to get suggestions from. Each one suggests its own kinds of places. Available options: `flights` (default) - Airports, cities, and countries. Their `id` is the departure_id or arrival_id of the Skyscanner Flights API. `hotels` - Cities, districts, airports, landmarks, and hotels. Their `id` is the entity_id of the Skyscanner Hotels API. `car_rental` - Airports, cities, districts, and train stations to pick up a rental car.",
+      "description": "Parameter defines the Skyscanner search box to get suggestions from. Each one suggests its own kinds of places. Available options: `flights` (default) - Airports, cities, and countries. Their `id` is the departure_id or arrival_id of the Skyscanner Flights API. `hotels` - Cities, districts, airports, landmarks, and hotels. Their `id` is the entity_id of the Skyscanner Hotels API. `car_rental` - Airports, cities, districts, and train stations to pick up a rental car. Their `id` is the pick_up_id or drop_off_id of the Skyscanner Car Rental API.",
       "group": "advanced_parameters"
     }
   },
