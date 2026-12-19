@@ -47,11 +47,11 @@
       "group": "advanced_filters"
     },
     "check_in_date": {
-      "description": "Parameter defines the check-in date. The format is YYYY-MM-DD (e.g., `2027-01-18`). It must be used together with check_out_date. Dates apply to accommodation lists, such as \ud39c\uc158, \ucea0\ud551\uc7a5, and \uae00\ub7a8\ud551. With dates, Naver Maps only returns the places available for the stay, and `price` is the average nightly price.",
+      "description": "Parameter defines the check-in date. The format is YYYY-MM-DD (e.g., `2027-01-19`). It must be used together with check_out_date. Dates apply to accommodation lists, such as \ud39c\uc158, \ucea0\ud551\uc7a5, and \uae00\ub7a8\ud551. With dates, Naver Maps only returns the places available for the stay, and `price` is the average nightly price.",
       "group": "dates_and_guests"
     },
     "check_out_date": {
-      "description": "Parameter defines the check-out date. The format is YYYY-MM-DD (e.g., `2027-01-20`). It must be used together with check_in_date, and be later than it.",
+      "description": "Parameter defines the check-out date. The format is YYYY-MM-DD (e.g., `2027-01-21`). It must be used together with check_in_date, and be later than it.",
       "group": "dates_and_guests"
     },
     "adults": {
@@ -88,7 +88,7 @@
     },
     "zero_trace": {
       "type": "checkbox",
-      "description": "Enterprise only. Parameter enables ZeroTrace mode. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
+      "description": "Parameter enables ZeroTrace Mode, which is available on Cloud and Enterprise plans. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
       "group": "serpapi_parameters"
     },
     "api_key": {

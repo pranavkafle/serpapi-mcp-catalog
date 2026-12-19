@@ -462,11 +462,11 @@
     },
     "outbound_date": {
       "required": true,
-      "description": "Parameter defines the outbound date, up to 1 year ahead. The format is YYYY-MM-DD (e.g., `2027-01-18`).",
+      "description": "Parameter defines the outbound date, up to 1 year ahead. The format is YYYY-MM-DD (e.g., `2027-01-19`).",
       "group": "dates_and_passengers"
     },
     "return_date": {
-      "description": "Parameter defines the return date of a round trip, up to 1 year ahead. The format is YYYY-MM-DD (e.g., `2027-01-25`). Without it, the search is for one-way flights.",
+      "description": "Parameter defines the return date of a round trip, up to 1 year ahead. The format is YYYY-MM-DD (e.g., `2027-01-26`). Without it, the search is for one-way flights.",
       "group": "dates_and_passengers"
     },
     "adults": {
@@ -530,7 +530,7 @@
     },
     "zero_trace": {
       "type": "checkbox",
-      "description": "Enterprise only. Parameter enables ZeroTrace mode. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
+      "description": "Parameter enables ZeroTrace Mode, which is available on Cloud and Enterprise plans. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
       "group": "serpapi_parameters"
     },
     "api_key": {

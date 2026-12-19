@@ -122,8 +122,27 @@
     },
     "data_cid": {
       "required": true,
-      "description": "Parameter defines the Google CID (customer identifier) of a place. This parameter can be found in Google Maps API local results, as well as in Google Search API and Google Local API local results under the name of place_id. You can also acquire it using Google's CID converter. Example CID for \"New York, NY, USA\": `14414772292044717666` Using data_cid for specific business locations or streets may produce inconsistent results due to limitations on Google's side; we recommend using the city or district level instead. Google Local Services API returns empty results for places outside of the USA. Parameter should not be confused with cid as they are different parameters.",
+      "description": "Parameter defines the Google CID (customer identifier) of a place. This parameter can be found in Google Maps API local results, as well as in Google Search API and Google Local API local results under the name of place_id. You can also acquire it using Google's CID converter. Example CID for \"New York, NY, USA\": `14414772292044717666` Using data_cid for specific business locations or streets may produce inconsistent results due to limitations on Google's side; we recommend using the city or district level instead. For places outside of the USA, set gl to the country of the place. Parameter should not be confused with cid as they are different parameters.",
       "group": "geographic_location"
+    },
+    "gl": {
+      "type": "select",
+      "options": [
+        "us",
+        "uk",
+        "gb",
+        "ie",
+        "ca",
+        "de",
+        "at",
+        "ch",
+        "fr",
+        "be",
+        "es",
+        "it"
+      ],
+      "description": "Parameter defines the country of the place in data_cid. It's a two-letter country code. (e.g., `us` for the United States (default), `uk` for United Kingdom, or `ca` for Canada). Supported countries: `us`, `uk`, `ie`, `ca`, `de`, `at`, `ch`, `fr`, `be`, `es`, and `it`. Google returns empty results when gl doesn't match the country of the place.",
+      "group": "localization"
     },
     "hl": {
       "type": "select",
@@ -773,7 +792,7 @@
         "zh-tw",
         "zu-za"
       ],
-      "description": "Parameter defines the language to use for the Google Local Services search. It's a two or three-letter language code. (e.g., `en` for English, `es` for Spanish, or `fr` for French), optionally followed by a two-letter or three-digit region code (e.g., `en-gb` for British English, or `es-419` for Latin American Spanish). Head to the Google languages page for a full list of supported Google languages.",
+      "description": "Parameter defines the language to use for the Google Local Services search. It's a two or three-letter language code (e.g., `en` for English, `es` for Spanish, or `fr` for French), optionally followed by a two-letter or three-digit region code (e.g., `en-gb` for British English, or `es-419` for Latin American Spanish). Head to the Google languages page for a full list of supported Google languages. In Switzerland and Belgium, some businesses only advertise in one of the country's languages, so the language also selects the ads. For places in Switzerland (`gl=ch`), `hl=fr` returns ads in French, `hl=it` returns ads in Italian, and all other hl values return ads in German. For places in Belgium (`gl=be`), `hl=fr` returns ads in French, and all other hl values return ads in Dutch. When using place parameters, cid, bid and pid, the value of hl needs to be the same as in the search that returned the place.",
       "group": "localization"
     },
     "job_type": {
@@ -2071,7 +2090,7 @@
     },
     "zero_trace": {
       "type": "checkbox",
-      "description": "Enterprise only. Parameter enables ZeroTrace mode. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
+      "description": "Parameter enables ZeroTrace Mode, which is available on Cloud and Enterprise plans. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
       "group": "serpapi_parameters"
     },
     "api_key": {

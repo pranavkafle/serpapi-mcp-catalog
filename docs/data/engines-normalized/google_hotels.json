@@ -988,12 +988,12 @@
     },
     "check_in_date": {
       "required": true,
-      "description": "Parameter defines the check-in date. The format is YYYY-MM-DD. e.g. `2026-12-19`",
+      "description": "Parameter defines the check-in date. The format is YYYY-MM-DD. e.g. `2026-12-20`",
       "group": "advanced_parameters"
     },
     "check_out_date": {
       "required": true,
-      "description": "Parameter defines the check-out date. The format is YYYY-MM-DD. e.g. `2026-12-20`",
+      "description": "Parameter defines the check-out date. The format is YYYY-MM-DD. e.g. `2026-12-21`",
       "group": "advanced_parameters"
     },
     "adults": {
@@ -1136,7 +1136,7 @@
     },
     "zero_trace": {
       "type": "checkbox",
-      "description": "Enterprise only. Parameter enables ZeroTrace mode. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
+      "description": "Parameter enables ZeroTrace Mode, which is available on Cloud and Enterprise plans. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
       "group": "serpapi_parameters"
     },
     "api_key": {

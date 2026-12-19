@@ -461,7 +461,7 @@
     },
     "pick_up_date": {
       "required": true,
-      "description": "Parameter defines the pick-up date. The format is YYYY-MM-DD (e.g., `2027-01-18`).",
+      "description": "Parameter defines the pick-up date. The format is YYYY-MM-DD (e.g., `2027-01-19`).",
       "group": "dates_and_driver"
     },
     "pick_up_time": {
@@ -470,7 +470,7 @@
     },
     "drop_off_date": {
       "required": true,
-      "description": "Parameter defines the drop-off date. The format is YYYY-MM-DD (e.g., `2027-01-21`). The drop-off must be later than the pick-up.",
+      "description": "Parameter defines the drop-off date. The format is YYYY-MM-DD (e.g., `2027-01-22`). The drop-off must be later than the pick-up.",
       "group": "dates_and_driver"
     },
     "drop_off_time": {
@@ -521,7 +521,7 @@
     },
     "zero_trace": {
       "type": "checkbox",
-      "description": "Enterprise only. Parameter enables ZeroTrace mode. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
+      "description": "Parameter enables ZeroTrace Mode, which is available on Cloud and Enterprise plans. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
       "group": "serpapi_parameters"
     },
     "api_key": {

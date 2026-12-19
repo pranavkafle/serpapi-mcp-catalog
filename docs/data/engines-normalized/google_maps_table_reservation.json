@@ -663,7 +663,7 @@
       "group": "advanced_parameters"
     },
     "date": {
-      "description": "Parameter defines the date of the reservation in the place's time zone. The format is YYYY-MM-DD. e.g. `2026-12-25`. It can't be more than 1 year from now. Defaults to the date suggested by Google Maps. The date used is returned in `search_information`.",
+      "description": "Parameter defines the date of the reservation in the place's time zone. The format is YYYY-MM-DD. e.g. `2026-12-26`. It can't be more than 1 year from now. Defaults to the date suggested by Google Maps. The date used is returned in `search_information`.",
       "group": "advanced_parameters"
     },
     "time": {
@@ -689,7 +689,7 @@
     },
     "zero_trace": {
       "type": "checkbox",
-      "description": "Enterprise only. Parameter enables ZeroTrace mode. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
+      "description": "Parameter enables ZeroTrace Mode, which is available on Cloud and Enterprise plans. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
       "group": "serpapi_parameters"
     },
     "api_key": {

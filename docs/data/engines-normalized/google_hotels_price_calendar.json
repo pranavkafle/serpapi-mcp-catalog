@@ -8,12 +8,12 @@
     },
     "start_date": {
       "required": true,
-      "description": "Parameter defines the first date of the price calendar. Each date has the best price of a 1-night stay starting that day. The format is YYYY-MM-DD. e.g. `2026-12-19`",
+      "description": "Parameter defines the first date of the price calendar. Each date has the best price of a 1-night stay starting that day. The format is YYYY-MM-DD. e.g. `2026-12-20`",
       "group": "advanced_parameters"
     },
     "end_date": {
       "required": true,
-      "description": "Parameter defines the last date of the price calendar. It can't be more than 3 years from now. The format is YYYY-MM-DD. e.g. `2027-02-16`",
+      "description": "Parameter defines the last date of the price calendar. It can't be more than 3 years from now. The format is YYYY-MM-DD. e.g. `2027-02-17`",
       "group": "advanced_parameters"
     },
     "adults": {
@@ -1029,7 +1029,7 @@
     },
     "zero_trace": {
       "type": "checkbox",
-      "description": "Enterprise only. Parameter enables ZeroTrace mode. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
+      "description": "Parameter enables ZeroTrace Mode, which is available on Cloud and Enterprise plans. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
       "group": "serpapi_parameters"
     },
     "api_key": {

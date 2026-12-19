@@ -13,7 +13,7 @@
       "group": "advanced_parameters"
     },
     "next_page_token": {
-      "description": "Parameter defines the next page token. It is used for retrieving the next page of results for stores. The token is returned as `stores_next_page_token` from the search results.",
+      "description": "Parameter defines the next page token. It is used for retrieving the next page of results for stores or user reviews. The token is returned as `stores_next_page_token` or `reviews_next_page_token` from the search results. A page of user reviews returns up to `100` reviews. A `reviews_next_page_token` expires: use it soon after the search that returned it.",
       "group": "pagination"
     }
   },
@@ -35,7 +35,7 @@
     },
     "zero_trace": {
       "type": "checkbox",
-      "description": "Enterprise only. Parameter enables ZeroTrace mode. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
+      "description": "Parameter enables ZeroTrace Mode, which is available on Cloud and Enterprise plans. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
       "group": "serpapi_parameters"
     },
     "api_key": {

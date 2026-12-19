@@ -36,7 +36,7 @@
       "group": "pagination"
     },
     "gpc": {
-      "description": "Parameter defines the time period for results. (e.g., `stf=1796975200,1797580000|stftype=1` only returns results from the past 7 days. First integer within the parameter,`1796975200` is Unix Timestamp for 7 days ago. Second integer,`1797580000` is Unix Timestamp for now.).",
+      "description": "Parameter defines the time period for results. (e.g., `stf=1797060490,1797665290|stftype=1` only returns results from the past 7 days. First integer within the parameter,`1797060490` is Unix Timestamp for 7 days ago. Second integer,`1797665290` is Unix Timestamp for now.).",
       "group": "advanced_filters"
     },
     "q5": {
@@ -88,7 +88,7 @@
     },
     "zero_trace": {
       "type": "checkbox",
-      "description": "Enterprise only. Parameter enables ZeroTrace mode. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
+      "description": "Parameter enables ZeroTrace Mode, which is available on Cloud and Enterprise plans. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
       "group": "serpapi_parameters"
     },
     "api_key": {

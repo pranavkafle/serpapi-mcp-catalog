@@ -23,6 +23,7 @@
     "baidu_news",
     "barnes_and_noble",
     "bbb",
+    "bbb_profile",
     "best_buy",
     "bing",
     "bing_copilot",
@@ -153,6 +154,9 @@
     "instagram_popular",
     "instagram_profile",
     "linkedin_ad_library",
+    "linkedin_jobs",
+    "linkedin_jobs_listing",
+    "linkedin_profile",
     "lowes",
     "meta_ad_library",
     "napa",
@@ -228,6 +232,7 @@
     "youtube_music",
     "youtube_video",
     "youtube_video_transcript",
-    "zillow"
+    "zillow",
+    "zillow_property"
   ]
 }
