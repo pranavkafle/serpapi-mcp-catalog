@@ -3,7 +3,7 @@
   "params": {
     "page_token": {
       "required": true,
-      "description": "Parameter defines the token to fetch the news of trending searches. Use `news_page_token` from our Google Trends Trending Now API \u2014 see the example.",
+      "description": "Parameter defines the token to fetch the news of trending searches. Use `news_page_token` from our Google Trends Trending Now API \u2014 see the example. The page token is only valid for a limited time. If your token has expired, request a new one from the Google Trends Trending Now API.",
       "group": "search_query"
     }
   },

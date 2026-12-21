@@ -461,7 +461,7 @@
     },
     "pick_up_date": {
       "required": true,
-      "description": "Parameter defines the pick-up date. The format is YYYY-MM-DD (e.g., `2027-01-20`).",
+      "description": "Parameter defines the pick-up date. The format is YYYY-MM-DD (e.g., `2027-01-21`).",
       "group": "dates_and_driver"
     },
     "pick_up_time": {
@@ -470,7 +470,7 @@
     },
     "drop_off_date": {
       "required": true,
-      "description": "Parameter defines the drop-off date. The format is YYYY-MM-DD (e.g., `2027-01-23`). The drop-off must be later than the pick-up.",
+      "description": "Parameter defines the drop-off date. The format is YYYY-MM-DD (e.g., `2027-01-24`). The drop-off must be later than the pick-up.",
       "group": "dates_and_driver"
     },
     "drop_off_time": {
