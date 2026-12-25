@@ -87,7 +87,7 @@
         "la",
         "lv",
         "lb",
-        "li",
+        "lr",
         "lt",
         "lu",
         "mo",
@@ -219,7 +219,7 @@
     "num": {
       "type": "number",
       "required": false,
-      "description": "Parameter defines the number of results you want to get per each page. It defaults to `10`. Maximum number of results you can get per page is `200`. Any number greater than maximum number will default to `200`.",
+      "description": "Parameter defines the number of results you want to get per each page. It defaults to `50`. Maximum number of results you can get per page is `200`. Any number greater than maximum number will default to `200`.",
       "group": "pagination"
     },
     "disallow_explicit": {

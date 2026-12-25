@@ -1,0 +1,132 @@
+{
+  "engine": "tiktok_explore",
+  "params": {
+    "category": {
+      "type": "select",
+      "options": [
+        "all",
+        "singing_dancing",
+        "comedy",
+        "sports",
+        "anime_comics",
+        "relationship",
+        "shows",
+        "lipsync",
+        "daily_life",
+        "beauty_care",
+        "games",
+        "society",
+        "outfit",
+        "cars",
+        "food",
+        "animals",
+        "family",
+        "drama",
+        "fitness_health",
+        "education",
+        "technology"
+      ],
+      "description": "Parameter defines the TikTok Explore topic category to browse. It defaults to `all` (all categories) and accepts either a category slug (for example, `comedy`, `sports`, `technology`) or a numeric TikTok category ID (`100` to `120`). Head to the TikTok Explore categories page for the full list of supported categories.",
+      "group": "search_query"
+    },
+    "gl": {
+      "type": "select",
+      "options": [
+        "us",
+        "gb",
+        "ca",
+        "au",
+        "nz",
+        "ie",
+        "de",
+        "fr",
+        "es",
+        "it",
+        "pt",
+        "nl",
+        "be",
+        "at",
+        "ch",
+        "se",
+        "no",
+        "dk",
+        "fi",
+        "pl",
+        "cz",
+        "ro",
+        "hu",
+        "gr",
+        "tr",
+        "il",
+        "ae",
+        "sa",
+        "eg",
+        "ma",
+        "br",
+        "mx",
+        "ar",
+        "co",
+        "cl",
+        "pe",
+        "jp",
+        "kr",
+        "tw",
+        "ph",
+        "id",
+        "th",
+        "vn",
+        "my",
+        "sg",
+        "pk",
+        "bd",
+        "ng",
+        "za",
+        "ke",
+        "ua",
+        "kz"
+      ],
+      "description": "Parameter defines the two-letter country code whose TikTok Explore feed to return. Use `us` (default) for the United States, `gb` or `uk` for the United Kingdom, `jp` for Japan, or `br` for Brazil. Head to the TikTok Explore countries page for a full list of supported countries.",
+      "group": "localization"
+    },
+    "num": {
+      "type": "number",
+      "description": "Parameter defines the maximum number of videos to return. It defaults to `16` and ranges from `1` to `30`. TikTok removes moderated posts after applying this limit, so the results can have fewer videos than requested.",
+      "group": "pagination"
+    }
+  },
+  "common_params": {
+    "engine": {
+      "required": true,
+      "description": "Set parameter to `tiktok_explore` to use the TikTok Explore API engine.",
+      "group": "serpapi_parameters"
+    },
+    "no_cache": {
+      "type": "checkbox",
+      "description": "Parameter will force SerpApi to fetch the TikTok Explore results even if a cached version is already present. A cache is served only if the query and all parameters are exactly the same. Cache expires after 1h. Cached searches are free, and are not counted towards your searches per month. It can be set to `false` (default) to allow results from the cache, or `true` to disallow results from the cache. no_cache and async parameters should not be used together.",
+      "group": "serpapi_parameters"
+    },
+    "async": {
+      "type": "checkbox",
+      "description": "Parameter defines the way you want to submit your search to SerpApi. It can be set to `false` (default) to open an HTTP connection and keep it open until you got your search results, or `true` to just submit your search to SerpApi and retrieve them later. In this case, you'll need to use our Searches Archive API to retrieve your results. async and no_cache parameters should not be used together. async should not be used on accounts with Ludicrous Speed enabled.",
+      "group": "serpapi_parameters"
+    },
+    "zero_trace": {
+      "type": "checkbox",
+      "description": "Parameter enables ZeroTrace Mode, which is available on Cloud and Enterprise plans. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
+      "group": "serpapi_parameters"
+    },
+    "api_key": {
+      "required": true,
+      "description": "Parameter defines the SerpApi private key to use.",
+      "group": "serpapi_parameters"
+    },
+    "output": {
+      "description": "Parameter defines the format of the result. It can be set to `json` (default) to get a structured JSON of the results, `html` to get the raw HTML retrieved, or `md` to get a Markdown-formatted version optimized for LLMs and AI agents.",
+      "group": "serpapi_parameters"
+    },
+    "json_restrictor": {
+      "description": "Parameter defines the fields you want to include in the output, reducing payload size for faster response. See the JSON Restrictor documentation for more details.",
+      "group": "serpapi_parameters"
+    }
+  }
+}

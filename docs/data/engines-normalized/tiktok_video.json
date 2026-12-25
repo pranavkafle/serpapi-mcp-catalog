@@ -3,7 +3,7 @@
   "params": {
     "video_id": {
       "required": false,
-      "description": "Parameter defines the numeric ID of the TikTok video or photo post. You can find this ID in the TikTok Discover API results or in a post URL (for example, `7720606070887959847` from `https://www.tiktok.com/@bundesliga/video/7720606070887959847`). Works on its own without `username`. Required unless `url` is provided; cannot be combined with `url`.",
+      "description": "Parameter defines the numeric ID of the TikTok video or photo post. You can find this ID in the TikTok Discover API and TikTok Explore API results or in a post URL (for example, `7720606070887959847` from `https://www.tiktok.com/@bundesliga/video/7720606070887959847`). Works on its own without `username`. Required unless `url` is provided; cannot be combined with `url`.",
       "group": "search_query"
     },
     "url": {
