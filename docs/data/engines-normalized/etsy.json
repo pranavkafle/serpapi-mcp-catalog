@@ -1,0 +1,152 @@
+{
+  "engine": "etsy",
+  "params": {
+    "q": {
+      "required": true,
+      "description": "Parameter defines the query you want to search. You can use anything that you would use in a regular Etsy search (e.g., `coffee mug`, `personalized necklace`, or `vintage lamp`).",
+      "group": "search_query"
+    },
+    "ship_to": {
+      "description": "Parameter defines the country the listings must ship to, like Etsy's Ship to filter. It's a two-letter country code (e.g., `us` for the United States, `gb` for the United Kingdom, or `de` for Germany).",
+      "group": "localization"
+    },
+    "shop_location": {
+      "description": "Parameter defines the location of the shops, like Etsy's Ships from filter. It's the GeoNames ID of a country (e.g., `6252001` for the United States, `2635167` for the United Kingdom, or `2921044` for Germany).",
+      "group": "localization"
+    },
+    "category": {
+      "description": "Parameter defines the category to search in. It's the path of the category in Etsy's URLs (e.g., `home-and-living` for Home & Living, or `home-and-living/kitchen-and-dining` for Kitchen & Dining).",
+      "group": "advanced_filters"
+    },
+    "min_price": {
+      "type": "number",
+      "description": "Parameter defines the minimum price of the listings (e.g., `10`).",
+      "group": "advanced_filters"
+    },
+    "max_price": {
+      "type": "number",
+      "description": "Parameter defines the maximum price of the listings (e.g., `50`).",
+      "group": "advanced_filters"
+    },
+    "free_shipping": {
+      "type": "checkbox",
+      "description": "Parameter defines whether to only show listings with free shipping. It can be set to `true` or `false` (default).",
+      "group": "advanced_filters"
+    },
+    "on_sale": {
+      "type": "checkbox",
+      "description": "Parameter defines whether to only show listings on sale. It can be set to `true` or `false` (default).",
+      "group": "advanced_filters"
+    },
+    "personalizable": {
+      "type": "checkbox",
+      "description": "Parameter defines whether to only show listings that can be personalized. It can be set to `true` or `false` (default).",
+      "group": "advanced_filters"
+    },
+    "item_format": {
+      "type": "select",
+      "options": [
+        "physical",
+        "digital"
+      ],
+      "description": "Parameter defines the format of the listings. By default, physical items and digital downloads are both shown. Available options: `physical` - Exclude digital downloads `digital` - Digital downloads only",
+      "group": "advanced_filters"
+    },
+    "vintage": {
+      "type": "checkbox",
+      "description": "Parameter defines whether to only show vintage items, like Etsy's Item type filter. It can be set to `true` or `false` (default).",
+      "group": "advanced_filters"
+    },
+    "etsys_pick": {
+      "type": "checkbox",
+      "description": "Parameter defines whether to only show Etsy's Picks, the listings selected by Etsy's style and trend editors. It can be set to `true` or `false` (default).",
+      "group": "advanced_filters"
+    },
+    "star_seller": {
+      "type": "checkbox",
+      "description": "Parameter defines whether to only show listings of Star Sellers. It can be set to `true` or `false` (default).",
+      "group": "advanced_filters"
+    },
+    "delivery_days": {
+      "type": "select",
+      "options": [
+        [
+          "7",
+          "Arrives within 7 days"
+        ],
+        [
+          "14",
+          "Arrives within 14 days"
+        ]
+      ],
+      "description": "Parameter defines the number of days the listings must arrive within, like Etsy's Estimated delivery filter. It can be set to `7` or `14`. Etsy estimates the delivery to the country of ship_to, which defaults to the United States when this parameter is set.",
+      "group": "advanced_filters"
+    },
+    "gift_card": {
+      "type": "checkbox",
+      "description": "Parameter defines whether to only show listings of shops that accept Etsy gift cards. It can be set to `true` or `false` (default).",
+      "group": "advanced_filters"
+    },
+    "gift_wrap": {
+      "type": "checkbox",
+      "description": "Parameter defines whether to only show listings that can be gift-wrapped. It can be set to `true` or `false` (default).",
+      "group": "advanced_filters"
+    },
+    "facet": {
+      "description": "Parameter defines the attribute filters to apply, like the filters Etsy suggests for a search (e.g., material, color, or occasion). It's a comma-separated list of filter IDs (e.g., `attr_357:83,attr_1:10` for Ceramic and White). Filter IDs are available in `filters[].options[].id` of the results. Like on Etsy, listings match any of the options chosen for a filter, and all the filters.",
+      "group": "advanced_filters"
+    },
+    "sort": {
+      "type": "select",
+      "options": [
+        "relevance",
+        "price_low",
+        "price_high",
+        "top_reviews",
+        "newest"
+      ],
+      "description": "Parameter defines the sorting of the results. It defaults to `relevance`. Available options: `relevance` - Most relevant (default) `price_low` - Lowest price `price_high` - Highest price `top_reviews` - Top customer reviews `newest` - Most recent",
+      "group": "sorting"
+    },
+    "page": {
+      "type": "number",
+      "description": "Parameter defines the page number of the results (e.g., `1` (default) is the first page of results, `2` is the 2nd page of results, etc.). Etsy returns up to 48 listings per page, plus ads, with up to 20 pages for relevance searches and up to 250 pages for sorted searches.",
+      "group": "pagination"
+    }
+  },
+  "common_params": {
+    "engine": {
+      "required": true,
+      "description": "Set parameter to `etsy` to use the Etsy API engine.",
+      "group": "serpapi_parameters"
+    },
+    "no_cache": {
+      "type": "checkbox",
+      "description": "Parameter will force SerpApi to fetch the Etsy results even if a cached version is already present. A cache is served only if the query and all parameters are exactly the same. Cache expires after 1h. Cached searches are free, and are not counted towards your searches per month. It can be set to `false` (default) to allow results from the cache, or `true` to disallow results from the cache. no_cache and async parameters should not be used together.",
+      "group": "serpapi_parameters"
+    },
+    "async": {
+      "type": "checkbox",
+      "description": "Parameter defines the way you want to submit your search to SerpApi. It can be set to `false` (default) to open an HTTP connection and keep it open until you got your search results, or `true` to just submit your search to SerpApi and retrieve them later. In this case, you'll need to use our Searches Archive API to retrieve your results. async and no_cache parameters should not be used together. async should not be used on accounts with Ludicrous Speed enabled.",
+      "group": "serpapi_parameters"
+    },
+    "zero_trace": {
+      "type": "checkbox",
+      "description": "Parameter enables ZeroTrace Mode, which is available on Cloud and Enterprise plans. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
+      "group": "serpapi_parameters"
+    },
+    "api_key": {
+      "required": true,
+      "description": "Parameter defines the SerpApi private key to use.",
+      "group": "serpapi_parameters"
+    },
+    "output": {
+      "description": "Parameter defines the format of the result. It can be set to `json` (default) to get a structured JSON of the results, `html` to get the raw HTML retrieved, or `md` to get a Markdown-formatted version optimized for LLMs and AI agents.",
+      "group": "serpapi_parameters"
+    },
+    "json_restrictor": {
+      "description": "Parameter defines the fields you want to include in the output, reducing payload size for faster response. See the JSON Restrictor documentation for more details.",
+      "group": "serpapi_parameters"
+    }
+  }
+}

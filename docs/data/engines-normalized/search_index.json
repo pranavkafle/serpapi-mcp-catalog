@@ -930,7 +930,7 @@
       "group": "advanced_filters"
     },
     "live": {
-      "description": "Parameter defines when to add live results to a web search without site or date filters. Use `auto` (default) to search live when needed, `true` to always try a live search, or `false` to use only indexed results. A duration such as `24h` triggers a live search when indexed results are too few or none of the top five is recent enough.",
+      "description": "Parameter defines when to supplement indexed results with direct fetches from origin websites (never upstream search engines like Google or Bing) on web searches without date filters. Use `auto` (default) to fetch origin pages when needed, `true` to always refresh candidate origin pages, or `false` to use only indexed data. A duration such as `24h` fetches origin pages when indexed results are too few or none of the top five is recent enough.",
       "group": "advanced_filters"
     },
     "snippet_chars": {
