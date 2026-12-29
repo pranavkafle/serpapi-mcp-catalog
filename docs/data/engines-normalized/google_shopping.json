@@ -285,7 +285,7 @@
         "vg",
         "wf"
       ],
-      "description": "Parameter defines the country to use for the Google search. It's a two-letter country code. (e.g., `us` for the United States, `uk` for United Kingdom, or `fr` for France) Head to the Google Shopping countries for a full list of supported Google Shopping countries. When location is a country or a state, it defaults to the country of the location.",
+      "description": "Parameter defines the country to use for the Google search. It's a two-letter country code. (e.g., `us` for the United States, `uk` for United Kingdom, or `fr` for France) Head to the Google Shopping countries for a full list of supported Google Shopping countries. Without location or uule, it defaults to `us`. When location is a country or a state in the Google Shopping countries, it defaults to that country. A location outside the Google Shopping countries returns results for the United States, or no results. This parameter overrides the country of location.",
       "group": "localization"
     },
     "hl": {
@@ -936,7 +936,7 @@
         "zh-tw",
         "zu-za"
       ],
-      "description": "Parameter defines the language to use for the Google Shopping search. It's a two or three-letter language code. (e.g., `en` for English, `es` for Spanish, or `fr` for French), optionally followed by a two-letter or three-digit region code (e.g., `en-gb` for British English, or `es-419` for Latin American Spanish). Head to the Google languages page for a full list of supported Google languages.",
+      "description": "Parameter defines the language to use for the Google Shopping search. It's a two or three-letter language code. (e.g., `en` for English, `es` for Spanish, or `fr` for French), optionally followed by a two-letter or three-digit region code (e.g., `en-gb` for British English, or `es-419` for Latin American Spanish). Head to the Google languages page for a full list of supported Google languages. Without location or uule, it defaults to `en`.",
       "group": "localization"
     },
     "as_dt": {
