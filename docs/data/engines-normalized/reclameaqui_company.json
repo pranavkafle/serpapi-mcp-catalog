@@ -1,0 +1,83 @@
+{
+  "engine": "reclameaqui_company",
+  "params": {
+    "shortname": {
+      "required": true,
+      "description": "Parameter defines the company by its ReclameAQUI shortname: the part of the URL of its page after `/empresa/` (e.g., `assistcard` for `https://www.reclameaqui.com.br/empresa/assistcard/`). Get it from `shortname` in the companies and in the `company` of the complaints of our ReclameAQUI API. Its `company_id` is not a shortname.",
+      "group": "search_query"
+    },
+    "q": {
+      "description": "Parameter defines the words to search in the complaints of the company, like the search box of its page (e.g., `reembolso`). ReclameAQUI's complaints are in Portuguese.",
+      "group": "advanced_filters"
+    },
+    "tab": {
+      "type": "select",
+      "options": [
+        "latest",
+        "solved",
+        "rated",
+        "unsolved",
+        "answered"
+      ],
+      "description": "Parameter defines the complaints to return, like the tabs of the company's page. `rated` has the complaints that the consumer rated, which are the ones of `solved` and `unsolved` together. It defaults to `latest`. Available options: `latest` - Latest (default) `solved` - Solved `rated` - Rated `unsolved` - Not solved `answered` - Answered",
+      "group": "advanced_filters"
+    },
+    "category": {
+      "description": "Parameter defines the ID of the category of the complaints, from the `value` of the `Categories` options of `filters` (with include_filters set to `true`) (e.g., `0000000000000175`).",
+      "group": "advanced_filters"
+    },
+    "product": {
+      "description": "Parameter defines the ID of the product or service of the complaints, from the `value` of the `Products` options of `filters` (with include_filters set to `true`) (e.g., `0000000000000919`).",
+      "group": "advanced_filters"
+    },
+    "problem": {
+      "description": "Parameter defines the ID of the problem of the complaints, from the `value` of the `Problems` options of `filters` (with include_filters set to `true`) (e.g., `0000000000000128`).",
+      "group": "advanced_filters"
+    },
+    "include_filters": {
+      "type": "checkbox",
+      "description": "Parameter defines whether `filters` includes the category, product, and problem options of the company. Set it to `true` to get the IDs for category, product, and problem. By default (`false`), searches with matches include only the `Tab` filter.",
+      "group": "advanced_filters"
+    },
+    "page": {
+      "type": "number",
+      "description": "Parameter defines the page number of the complaints (e.g., `1` (default) is the first page of results, `2` is the 2nd page of results, etc.). Each page has up to `5` complaints, and ReclameAQUI serves up to `51` pages of the complaints of a company, and up to `501` when q is set, whatever `total_results` says.",
+      "group": "pagination"
+    }
+  },
+  "common_params": {
+    "engine": {
+      "required": true,
+      "description": "Set parameter to `reclameaqui_company` to use the ReclameAQUI Company API engine.",
+      "group": "serpapi_parameters"
+    },
+    "no_cache": {
+      "type": "checkbox",
+      "description": "Parameter will force SerpApi to fetch the ReclameAQUI Company results even if a cached version is already present. A cache is served only if the query and all parameters are exactly the same. Cache expires after 1h. Cached searches are free, and are not counted towards your searches per month. It can be set to `false` (default) to allow results from the cache, or `true` to disallow results from the cache. no_cache and async parameters should not be used together.",
+      "group": "serpapi_parameters"
+    },
+    "async": {
+      "type": "checkbox",
+      "description": "Parameter defines the way you want to submit your search to SerpApi. It can be set to `false` (default) to open an HTTP connection and keep it open until you got your search results, or `true` to just submit your search to SerpApi and retrieve them later. In this case, you'll need to use our Searches Archive API to retrieve your results. async and no_cache parameters should not be used together. async should not be used on accounts with Ludicrous Speed enabled.",
+      "group": "serpapi_parameters"
+    },
+    "zero_trace": {
+      "type": "checkbox",
+      "description": "Parameter enables ZeroTrace Mode, which is available on Cloud and Enterprise plans. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
+      "group": "serpapi_parameters"
+    },
+    "api_key": {
+      "required": true,
+      "description": "Parameter defines the SerpApi private key to use.",
+      "group": "serpapi_parameters"
+    },
+    "output": {
+      "description": "Parameter defines the format of the result. It can be set to `json` (default) to get a structured JSON of the results, `html` to get the raw HTML retrieved, or `md` to get a Markdown-formatted version optimized for LLMs and AI agents.",
+      "group": "serpapi_parameters"
+    },
+    "json_restrictor": {
+      "description": "Parameter defines the fields you want to include in the output, reducing payload size for faster response. See the JSON Restrictor documentation for more details.",
+      "group": "serpapi_parameters"
+    }
+  }
+}

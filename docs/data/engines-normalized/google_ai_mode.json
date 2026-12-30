@@ -919,7 +919,7 @@
     },
     "continuable": {
       "type": "checkbox",
-      "description": "Set parameter to `true` to make the conversation continuable. It defaults to `false`. When set to `true`, SerpApi will return a subsequent_request_token in the response which can be used to continue the conversation with a follow-up question that includes the prior exchange as context (multi-turn).",
+      "description": "SerpApi now returns a subsequent_request_token in the response without this parameter. The token can be used to continue the conversation with a follow-up question that includes the prior exchange as context (multi-turn). It is not returned when the answer cannot be continued. This parameter is deprecated.",
       "group": "subsequent_request"
     },
     "subsequent_request_token": {

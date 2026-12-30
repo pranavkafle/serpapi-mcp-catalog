@@ -209,11 +209,11 @@
       "group": "localization"
     },
     "check_in_date": {
-      "description": "Parameter defines the check-in date. The format is YYYY-MM-DD (e.g., `2027-01-29`). It must be used together with check_out_date. When dates aren't set, Airbnb suggests dates for each place and returns prices for these dates. They are available in `check_in_date` and `check_out_date` of each result. The suggested length of stay varies (e.g., 1, 2, or 5 nights).",
+      "description": "Parameter defines the check-in date. The format is YYYY-MM-DD (e.g., `2027-01-30`). It must be used together with check_out_date. When dates aren't set, Airbnb suggests dates for each place and returns prices for these dates. They are available in `check_in_date` and `check_out_date` of each result. The suggested length of stay varies (e.g., 1, 2, or 5 nights).",
       "group": "dates_and_guests"
     },
     "check_out_date": {
-      "description": "Parameter defines the check-out date. The format is YYYY-MM-DD (e.g., `2027-02-02`). It must be used together with check_in_date, and be later than it.",
+      "description": "Parameter defines the check-out date. The format is YYYY-MM-DD (e.g., `2027-02-03`). It must be used together with check_in_date, and be later than it.",
       "group": "dates_and_guests"
     },
     "adults": {
