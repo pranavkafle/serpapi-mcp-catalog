@@ -1,0 +1,163 @@
+{
+  "engine": "myntra",
+  "params": {
+    "q": {
+      "required": true,
+      "description": "Parameter defines the query you want to search. You can use anything that you would use in a regular Myntra search (e.g., `shoes`, `red nike shoes`, or `cotton kurta for women`).",
+      "group": "search_query"
+    },
+    "delivery_zip": {
+      "description": "Parameter defines the Indian ZIP code to deliver to (e.g., `560001` for Bengaluru), like the PIN code of Myntra's Delivery Time filter. To get the available Delivery Time filter options, set this parameter without delivery_time.",
+      "group": "localization"
+    },
+    "sort_by": {
+      "type": "select",
+      "options": [
+        "recommended",
+        "whats_new",
+        "popularity",
+        "better_discount",
+        "price_high_to_low",
+        "price_low_to_high",
+        "customer_rating"
+      ],
+      "description": "Parameter defines the sorting of the results. It defaults to `recommended`. Available options: `recommended` - Recommended `whats_new` - What's New `popularity` - Popularity `better_discount` - Better Discount `price_high_to_low` - Price: High to Low `price_low_to_high` - Price: Low to High `customer_rating` - Customer Rating Myntra returns sponsored products only for `recommended` sorting.",
+      "group": "advanced_filters"
+    },
+    "filters": {
+      "description": "Parameter defines the filters to apply, like Myntra's filters (e.g., brands, categories, colors, or sizes). Each filter is its name, `:`, and its comma-separated values, and filters are separated by `::` (e.g., `Brand:Nike,Puma::Color:Black`). Like on Myntra, values are case-sensitive. The filters and their values are in `filters` of the results.",
+      "group": "advanced_filters"
+    },
+    "min_price": {
+      "type": "number",
+      "description": "Parameter defines the minimum price of the products, in Indian rupees (e.g., `500`).",
+      "group": "advanced_filters"
+    },
+    "max_price": {
+      "type": "number",
+      "description": "Parameter defines the maximum price of the products, in Indian rupees (e.g., `2000`).",
+      "group": "advanced_filters"
+    },
+    "discount": {
+      "type": "select",
+      "options": [
+        [
+          "10",
+          "10% and above"
+        ],
+        [
+          "20",
+          "20% and above"
+        ],
+        [
+          "30",
+          "30% and above"
+        ],
+        [
+          "40",
+          "40% and above"
+        ],
+        [
+          "50",
+          "50% and above"
+        ],
+        [
+          "60",
+          "60% and above"
+        ],
+        [
+          "70",
+          "70% and above"
+        ],
+        [
+          "80",
+          "80% and above"
+        ],
+        [
+          "90",
+          "90% and above"
+        ]
+      ],
+      "description": "Parameter defines the minimum discount of the products, in percent, like Myntra's Discount Range filter. It can be set to `10`, `20`, `30`, `40`, `50`, `60`, `70`, `80`, or `90` (e.g., `40` for products with 40% off and above).",
+      "group": "advanced_filters"
+    },
+    "min_rating": {
+      "type": "select",
+      "options": [
+        [
+          "1",
+          "1\u2605 & above"
+        ],
+        [
+          "2",
+          "2\u2605 & above"
+        ],
+        [
+          "3",
+          "3\u2605 & above"
+        ],
+        [
+          "4",
+          "4\u2605 & above"
+        ]
+      ],
+      "description": "Parameter defines the minimum rating of the products, out of 5, like Myntra's Rating filter. It can be set to `1`, `2`, `3`, or `4` (e.g., `4` for products rated 4 and above). It applies to every search, also when Myntra doesn't show it among the filters of the search (e.g., `shoes`).",
+      "group": "advanced_filters"
+    },
+    "delivery_time": {
+      "type": "select",
+      "options": [
+        "within_2h",
+        "today",
+        "tomorrow",
+        "within_2d"
+      ],
+      "description": "Parameter defines how fast the products are delivered to delivery_zip, which it needs, like Myntra's Delivery Time filter. Available options: `within_2h` - Within 2 hours `today` - By Today `tomorrow` - By Tomorrow `within_2d` - Within 2 Days Like on Myntra, the delivery times depend on the ZIP code and the time of day, and the ones Myntra offers are in the Delivery Time filter in `filters` of the results.",
+      "group": "advanced_filters"
+    },
+    "num": {
+      "type": "number",
+      "description": "Parameter defines the maximum number of products per page, sponsored products included, from `1` to `100`. It defaults to `50`, like on Myntra.",
+      "group": "pagination"
+    },
+    "next_page_token": {
+      "description": "Parameter defines the token of the next page of results, from `serpapi_pagination.next_page_token` of the previous page. Like on Myntra, pages are only reachable from the previous one, and have up to num products each, sponsored products included. Like on Myntra, a next page can have fewer products than `total_results` announces, or none.",
+      "group": "pagination"
+    }
+  },
+  "common_params": {
+    "engine": {
+      "required": true,
+      "description": "Set parameter to `myntra` to use the Myntra API engine.",
+      "group": "serpapi_parameters"
+    },
+    "no_cache": {
+      "type": "checkbox",
+      "description": "Parameter will force SerpApi to fetch the Myntra results even if a cached version is already present. A cache is served only if the query and all parameters are exactly the same. Cache expires after 1h. Cached searches are free, and are not counted towards your searches per month. It can be set to `false` (default) to allow results from the cache, or `true` to disallow results from the cache. no_cache and async parameters should not be used together.",
+      "group": "serpapi_parameters"
+    },
+    "async": {
+      "type": "checkbox",
+      "description": "Parameter defines the way you want to submit your search to SerpApi. It can be set to `false` (default) to open an HTTP connection and keep it open until you got your search results, or `true` to just submit your search to SerpApi and retrieve them later. In this case, you'll need to use our Searches Archive API to retrieve your results. async and no_cache parameters should not be used together. async should not be used on accounts with Ludicrous Speed enabled.",
+      "group": "serpapi_parameters"
+    },
+    "zero_trace": {
+      "type": "checkbox",
+      "description": "Parameter enables ZeroTrace Mode, which is available on Cloud and Enterprise plans. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
+      "group": "serpapi_parameters"
+    },
+    "api_key": {
+      "required": true,
+      "description": "Parameter defines the SerpApi private key to use.",
+      "group": "serpapi_parameters"
+    },
+    "output": {
+      "description": "Parameter defines the format of the result. It can be set to `json` (default) to get a structured JSON of the results, `html` to get the raw HTML retrieved, or `md` to get a Markdown-formatted version optimized for LLMs and AI agents.",
+      "group": "serpapi_parameters"
+    },
+    "json_restrictor": {
+      "description": "Parameter defines the fields you want to include in the output, reducing payload size for faster response. See the JSON Restrictor documentation for more details.",
+      "group": "serpapi_parameters"
+    }
+  }
+}

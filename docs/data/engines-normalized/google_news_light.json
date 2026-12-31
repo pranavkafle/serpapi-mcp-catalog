@@ -1157,6 +1157,10 @@
       "description": "Parameter allows you to specify that all search results should be pages from a given site. By setting the as_dt parameter, you can also use it to exclude pages from a given site from your search results.",
       "group": "advanced_search_query_parameters"
     },
+    "tbs": {
+      "description": "(to be searched) parameter defines advanced search parameters that aren't possible in the regular query field. (e.g., `qdr:h` for the results of the past hour).",
+      "group": "advanced_filters"
+    },
     "safe": {
       "type": "select",
       "options": [

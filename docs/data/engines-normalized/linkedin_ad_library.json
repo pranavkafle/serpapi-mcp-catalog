@@ -33,7 +33,7 @@
       "group": "date_range"
     },
     "end_date": {
-      "description": "Parameter defines the end date of a custom date range. The format is YYYY-MM-DD (e.g., `2026-12-29`). It must be used together with start_date, and be later than it. The date must be in the past: an end date of today returns no ads.",
+      "description": "Parameter defines the end date of a custom date range. The format is YYYY-MM-DD (e.g., `2026-12-30`). It must be used together with start_date, and be later than it. The date must be in the past: an end date of today returns no ads.",
       "group": "date_range"
     },
     "impressions_min": {

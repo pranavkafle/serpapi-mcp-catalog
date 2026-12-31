@@ -10,6 +10,18 @@
       "description": "Parameter defines the NAPA Auto Parts store to get the prices, promotions, and availability from. It's the number at the end of the URL of the store page on napaonline.com (e.g., `22706` for `https://www.napaonline.com/en/ca/healdsburg/store/22706`). It defaults to `28693`, a store in Chicago, IL. Prices and availability differ between stores, and only the products available to the store are listed.",
       "group": "localization"
     },
+    "vehicle_year": {
+      "description": "Parameter defines the year of the vehicle to find parts for (e.g., `2015`). Parameter requires vehicle_make and vehicle_model parameters to also be set.",
+      "group": "vehicle"
+    },
+    "vehicle_make": {
+      "description": "Parameter defines the make of the vehicle, as named on NAPA (e.g., `Toyota`). Parameter requires vehicle_year and vehicle_model parameters to also be set.",
+      "group": "vehicle"
+    },
+    "vehicle_model": {
+      "description": "Parameter defines the model of the vehicle, as named on NAPA (e.g., `Camry`, or `F150 1/2 Ton - Pickup`). Like on napaonline.com, only the products that fit the vehicle are returned, without the universal ones (e.g., no `Brakleen`), except for the searches NAPA adds them to (e.g., `floor mats` or `battery charger`). The Fitment filter changes this (e.g., facet set to `universal:Exact Fit||universal:Universal` returns both, and `universal:` removes the filter). Parameter requires vehicle_year and vehicle_make parameters to also be set.",
+      "group": "vehicle"
+    },
     "sort": {
       "type": "select",
       "options": [
@@ -21,6 +33,10 @@
         "part_number"
       ],
       "description": "Parameter defines the sorting of the results. It defaults to `relevance`. Available options: `relevance` - Relevance (default) `price_low_to_high` - Price - low to high `price_high_to_low` - Price - high to low `product_description` - Product description `line_abbreviation` - Product line abbreviation `part_number` - Part number",
+      "group": "advanced_parameters"
+    },
+    "facet": {
+      "description": "Parameter defines the filters to apply, like NAPA's filters (e.g., brands, part types, sizes, or price ranges). It's a list of filter values separated by `||` (e.g., `brands:CRC||brands:3M||price:[0 TO 100]` for CRC or 3M products up to $100). The products match any of the values of a filter, and every filter. Filter values are case-sensitive and must be used exactly as returned (e.g., `brands:CRC`, not `brands:crc`). A value that doesn't match returns no results, and an unknown filter is ignored. Filter values are available in `filters[].options[].value` of the results when include_filters is set to `true`. The exception is `universal:`, which removes the Fitment filter that is applied by default when a vehicle is set.",
       "group": "advanced_parameters"
     },
     "page": {
@@ -61,6 +77,11 @@
     },
     "json_restrictor": {
       "description": "Parameter defines the fields you want to include in the output, reducing payload size for faster response. See the JSON Restrictor documentation for more details.",
+      "group": "serpapi_parameters"
+    },
+    "include_filters": {
+      "type": "checkbox",
+      "description": "Parameter defines whether to include the `filters` of the search in the JSON response, with the values to use in facet. It can be set to `true` or `false` (default).",
       "group": "serpapi_parameters"
     }
   }
