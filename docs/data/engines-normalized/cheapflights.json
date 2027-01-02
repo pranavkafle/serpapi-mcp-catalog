@@ -1,0 +1,357 @@
+{
+  "engine": "cheapflights",
+  "params": {
+    "departure_id": {
+      "description": "Parameter defines the departure airport or city code. It's an uppercase 3-letter IATA code, like the codes Cheapflights shows in its search form. For example, `JFK` is New York John F. Kennedy International Airport, and `NYC` is all New York airports. You can search for codes on IATA. You can specify multiple departure airports by separating them with a comma (e.g., `JFK,EWR`). Parameter is required, unless type is `3` (Multi-city).",
+      "group": "search_query"
+    },
+    "arrival_id": {
+      "description": "Parameter defines the arrival airport or city code. It's an uppercase 3-letter IATA code, like the codes Cheapflights shows in its search form. For example, `LAX` is Los Angeles International Airport, and `LON` is all London airports. You can search for codes on IATA. You can specify multiple arrival airports by separating them with a comma (e.g., `LAX,BUR`). Parameter is required, unless type is `3` (Multi-city).",
+      "group": "search_query"
+    },
+    "cheapflights_domain": {
+      "type": "select",
+      "options": [
+        "cheapflights.com",
+        "cheapflights.ca",
+        "cheapflights.co.uk",
+        "cheapflights.com.au",
+        "cheapflights.co.nz",
+        "cheapflights.co.za",
+        "cheapflights.com.sg",
+        "cheapflights.com.hk"
+      ],
+      "description": "Parameter defines the Cheapflights domain to use. The domain sets the country of the results and their default currency (e.g., `cheapflights.co.uk` for the United Kingdom in GBP). It defaults to `cheapflights.com`. Available options: `cheapflights.com` - United States (USD) (default) `cheapflights.ca` - Canada (CAD) `cheapflights.co.uk` - United Kingdom (GBP) `cheapflights.com.au` - Australia (AUD) `cheapflights.co.nz` - New Zealand (NZD) `cheapflights.co.za` - South Africa (ZAR) `cheapflights.com.sg` - Singapore (SGD) `cheapflights.com.hk` - Hong Kong (HKD)",
+      "group": "localization"
+    },
+    "currency": {
+      "type": "select",
+      "options": [
+        "AED",
+        "AFN",
+        "ALL",
+        "AMD",
+        "ANG",
+        "AOA",
+        "ARS",
+        "AUD",
+        "AWG",
+        "AZN",
+        "BAM",
+        "BBD",
+        "BDT",
+        "BGN",
+        "BHD",
+        "BMD",
+        "BND",
+        "BOB",
+        "BRL",
+        "BSD",
+        "BWP",
+        "BZD",
+        "CAD",
+        "CDF",
+        "CHF",
+        "CLP",
+        "CNY",
+        "COP",
+        "CRC",
+        "CVE",
+        "CZK",
+        "DKK",
+        "DOP",
+        "DZD",
+        "EGP",
+        "ETB",
+        "EUR",
+        "FJD",
+        "GBP",
+        "GEL",
+        "GHS",
+        "GNF",
+        "GTQ",
+        "GYD",
+        "HKD",
+        "HNL",
+        "HTG",
+        "HUF",
+        "IDR",
+        "ILS",
+        "INR",
+        "IQD",
+        "ISK",
+        "JMD",
+        "JOD",
+        "JPY",
+        "KES",
+        "KGS",
+        "KHR",
+        "KRW",
+        "KWD",
+        "KYD",
+        "KZT",
+        "LAK",
+        "LBP",
+        "LKR",
+        "LRD",
+        "LSL",
+        "LYD",
+        "MAD",
+        "MDL",
+        "MGA",
+        "MKD",
+        "MMK",
+        "MNT",
+        "MOP",
+        "MRU",
+        "MUR",
+        "MVR",
+        "MXN",
+        "MYR",
+        "MZN",
+        "NAD",
+        "NGN",
+        "NIO",
+        "NOK",
+        "NPR",
+        "NZD",
+        "OMR",
+        "PAB",
+        "PEN",
+        "PGK",
+        "PHP",
+        "PKR",
+        "PLN",
+        "PYG",
+        "QAR",
+        "RON",
+        "RSD",
+        "SAR",
+        "SBD",
+        "SCR",
+        "SDG",
+        "SEK",
+        "SGD",
+        "SHP",
+        "SRD",
+        "SYP",
+        "SZL",
+        "THB",
+        "TJS",
+        "TND",
+        "TRY",
+        "TTD",
+        "TWD",
+        "TZS",
+        "UAH",
+        "UGX",
+        "USD",
+        "UYU",
+        "UZS",
+        "VND",
+        "VUV",
+        "XAF",
+        "XCD",
+        "XOF",
+        "XPF",
+        "YER",
+        "ZAR",
+        "ZMW"
+      ],
+      "description": "Parameter defines the currency of the returned prices, like Cheapflights' currency picker. It defaults to the currency of the Cheapflights domain (e.g., `USD` for `cheapflights.com`, or `GBP` for `cheapflights.co.uk`).",
+      "group": "localization"
+    },
+    "type": {
+      "type": "select",
+      "options": [
+        [
+          "1",
+          "Round trip"
+        ],
+        [
+          "2",
+          "One way"
+        ],
+        [
+          "3",
+          "Multi-city"
+        ]
+      ],
+      "description": "Parameter defines the type of the flights. Available options: `1` - Round trip (default) `2` - One way `3` - Multi-city When this parameter is set to `3`, use multi_city_json to set the flights.",
+      "group": "trip"
+    },
+    "outbound_date": {
+      "description": "Parameter defines the outbound date. The format is YYYY-MM-DD (e.g., `2027-02-02`). Parameter is required when type is `1` (Round trip) or `2` (One way). Parameter can't be used when type is `3` (Multi-city). Use `date` inside multi_city_json instead.",
+      "group": "trip"
+    },
+    "return_date": {
+      "description": "Parameter defines the return date. The format is YYYY-MM-DD (e.g., `2027-02-09`). Parameter is required when type is `1` (Round trip), and can't be used otherwise.",
+      "group": "trip"
+    },
+    "multi_city_json": {
+      "description": "Parameter defines the flights of a multi-city trip, up to 6. It's a JSON string containing flight objects, with the same fields as in the Google Flights API: `departure_id` - The departure airport or city code. The format is the same as the main departure_id parameter. `arrival_id` - The arrival airport or city code. The format is the same as the main arrival_id parameter. `date` - Flight date. The format is the same as the outbound_date parameter. `times` - Time range for the flight. The format is the same as the outbound_times parameter. This field is optional. Example: `[{\"departure_id\":\"NYC\",\"arrival_id\":\"LAX\",\"date\":\"2027-02-02\"},{\"departure_id\":\"LAX\",\"arrival_id\":\"SFO\",\"date\":\"2027-02-06\"},{\"departure_id\":\"SFO\",\"arrival_id\":\"NYC\",\"date\":\"2027-02-10\",\"times\":\"8,18\"}]`",
+      "group": "trip"
+    },
+    "travel_class": {
+      "type": "select",
+      "options": [
+        [
+          1,
+          "Economy"
+        ],
+        [
+          2,
+          "Premium economy"
+        ],
+        [
+          3,
+          "Business"
+        ],
+        [
+          4,
+          "First"
+        ]
+      ],
+      "description": "Parameter defines the travel class (Cheapflights' cabin class). Available options: `1` - Economy (default) `2` - Premium economy `3` - Business `4` - First",
+      "group": "trip"
+    },
+    "adults": {
+      "type": "number",
+      "description": "Parameter defines the number of adults (ages 18 or above). Default to 1.",
+      "group": "number_of_passengers"
+    },
+    "children": {
+      "type": "number",
+      "description": "Parameter defines the number of children (ages 2 to 11). Default to 0.",
+      "group": "number_of_passengers"
+    },
+    "infants_in_seat": {
+      "type": "number",
+      "description": "Parameter defines the number of infants (under 2) in their own seat. Default to 0.",
+      "group": "number_of_passengers"
+    },
+    "infants_on_lap": {
+      "type": "number",
+      "description": "Parameter defines the number of infants (under 2) on lap, up to 1 per adult. Default to 0. Like Cheapflights, prices are then for all passengers instead of per passenger, except in text ads. The total number of passengers can't be more than 9.",
+      "group": "number_of_passengers"
+    },
+    "sort_by": {
+      "type": "select",
+      "options": [
+        "best",
+        "cheapest",
+        "quickest",
+        "earliest_takeoff",
+        "latest_takeoff",
+        "earliest_landing",
+        "latest_landing",
+        "earliest_return_takeoff",
+        "latest_return_takeoff",
+        "earliest_return_landing",
+        "latest_return_landing",
+        "highest_price",
+        "slowest"
+      ],
+      "description": "Parameter defines the sorting order of the results, like Cheapflights' sort options. Available options: `best` - Best (default) `cheapest` - Cheapest `quickest` - Quickest `earliest_takeoff` - Earliest take-off `latest_takeoff` - Latest take-off `earliest_landing` - Earliest landing `latest_landing` - Latest landing `earliest_return_takeoff` - Earliest take-off of the return flight `latest_return_takeoff` - Latest take-off of the return flight `earliest_return_landing` - Earliest landing of the return flight `latest_return_landing` - Latest landing of the return flight `highest_price` - Highest price `slowest` - Slowest The return flight options are only available when type is `1` (Round trip).",
+      "group": "sorting"
+    },
+    "stops": {
+      "type": "select",
+      "options": [
+        [
+          0,
+          "Any number of stops"
+        ],
+        [
+          1,
+          "Nonstop only"
+        ],
+        [
+          2,
+          "1 stop or fewer"
+        ]
+      ],
+      "description": "Parameter defines the number of stops of each flight. Available options: `0` - Any number of stops (default) `1` - Nonstop only `2` - 1 stop or fewer",
+      "group": "advanced_filters"
+    },
+    "include_airlines": {
+      "description": "Parameter defines the airline codes to be included, like Cheapflights' Airlines filter. Split multiple airlines with comma (e.g., `UA,DL`). Each airline code should be a 2-character IATA code consisting of either two uppercase letters or one uppercase letter and one digit, or a Cheapflights code of two digits (e.g., `62` for Lift) or four uppercase letters (e.g., `ASHA` for some Alaska Airlines flights). You can search for airline codes on IATA, or get them from the `flight_number` of the results (e.g., `ASHA` from `ASHA 829`). Flights that mix airlines are only included with `MULT` (Multiple airlines), next to the codes of their airlines. For example, `MULT,UA,AA` also includes the flights that combine United Airlines and American Airlines. include_airlines and exclude_airlines parameters can't be used together.",
+      "group": "advanced_filters"
+    },
+    "exclude_airlines": {
+      "description": "Parameter defines the airline codes to be excluded. Split multiple airlines with comma (e.g., `AA,B6`). The format is the same as the include_airlines parameter. Some airlines have several codes on Cheapflights, like Ryanair (`FR,RK`) or Alaska Airlines on Hawaii flights (`AS,ASHA`). They're only excluded when all their codes are listed. `MULT` (Multiple airlines) excludes the flights that mix airlines. include_airlines and exclude_airlines parameters can't be used together.",
+      "group": "advanced_filters"
+    },
+    "max_price": {
+      "type": "number",
+      "description": "Parameter defines the maximum price per passenger, or for all passengers when infants_on_lap is set, in the currency of the results. Default to unlimited.",
+      "group": "advanced_filters"
+    },
+    "outbound_times": {
+      "description": "Parameter defines the take-off and landing times range of the outbound flight, like Cheapflights' Times filter. It's a string containing two (for take-off only) or four (for take-off and landing) comma-separated numbers. Each number represents the beginning of an hour. For example: `4,18`: 4:00 AM - 7:00 PM take-off `19,23`: 7:00 PM - 12:00 AM take-off `4,18,3,19`: 4:00 AM - 7:00 PM take-off, 3:00 AM - 8:00 PM landing",
+      "group": "advanced_filters"
+    },
+    "return_times": {
+      "description": "Parameter defines the take-off and landing times range of the return flight. The format is the same as the outbound_times parameter. Parameter should only be used when type is `1` (Round trip).",
+      "group": "advanced_filters"
+    },
+    "max_duration": {
+      "type": "number",
+      "description": "Parameter defines the maximum duration of each flight, including layovers, in minutes, like Cheapflights' Duration filter. For example, specify `600` for 10 hours.",
+      "group": "advanced_filters"
+    },
+    "layover_duration": {
+      "description": "Parameter defines the layover duration, in minutes. It's a string containing two comma-separated numbers. For example, specify `90,330` for 1 hr 30 min - 5 hr 30 min. Like on Cheapflights, nonstop flights count as a 0-minute layover: start the range at `0` (e.g., `0,330`) to keep them.",
+      "group": "advanced_filters"
+    },
+    "exclude_basic": {
+      "type": "checkbox",
+      "description": "Set to `true` to only show fares with seat selection and a carry-on bag, like Cheapflights' Hide basic tickets filter. Default to `false`.",
+      "group": "advanced_filters"
+    },
+    "page": {
+      "type": "number",
+      "description": "Value is used to get results on a specific page (e.g., `1` (default) is the first page of results, `2` is the 2nd page of results, `3` is the 3rd page of results, etc.). Cheapflights returns up to 50 flights per page.",
+      "group": "pagination"
+    },
+    "session_token": {
+      "description": "Parameter defines the token that keeps the same Cheapflights search and cluster between pages. Without it, the next pages start a fresh search and can repeat or skip flights. It's returned in `serpapi_pagination.session_token`, and the links of `serpapi_pagination` already include it. If the search in the token has expired or can't be found, SerpApi falls back to a fresh search.",
+      "group": "pagination"
+    }
+  },
+  "common_params": {
+    "engine": {
+      "required": true,
+      "description": "Set parameter to `cheapflights` to use the Cheapflights API engine.",
+      "group": "serpapi_parameters"
+    },
+    "no_cache": {
+      "type": "checkbox",
+      "description": "Parameter will force SerpApi to fetch the Cheapflights results even if a cached version is already present. A cache is served only if the query and all parameters are exactly the same. Cache expires after 1h. Cached searches are free, and are not counted towards your searches per month. It can be set to `false` (default) to allow results from the cache, or `true` to disallow results from the cache. no_cache and async parameters should not be used together.",
+      "group": "serpapi_parameters"
+    },
+    "async": {
+      "type": "checkbox",
+      "description": "Parameter defines the way you want to submit your search to SerpApi. It can be set to `false` (default) to open an HTTP connection and keep it open until you got your search results, or `true` to just submit your search to SerpApi and retrieve them later. In this case, you'll need to use our Searches Archive API to retrieve your results. async and no_cache parameters should not be used together. async should not be used on accounts with Ludicrous Speed enabled.",
+      "group": "serpapi_parameters"
+    },
+    "zero_trace": {
+      "type": "checkbox",
+      "description": "Parameter enables ZeroTrace Mode, which is available on Cloud and Enterprise plans. It can be set to `false` (default) or `true`. Enable this mode to skip storing search parameters, search files, and search metadata on our servers. This may make debugging more difficult.",
+      "group": "serpapi_parameters"
+    },
+    "api_key": {
+      "required": true,
+      "description": "Parameter defines the SerpApi private key to use.",
+      "group": "serpapi_parameters"
+    },
+    "output": {
+      "description": "Parameter defines the format of the result. It can be set to `json` (default) to get a structured JSON of the results, `html` to get the raw HTML retrieved, or `md` to get a Markdown-formatted version optimized for LLMs and AI agents.",
+      "group": "serpapi_parameters"
+    },
+    "json_restrictor": {
+      "description": "Parameter defines the fields you want to include in the output, reducing payload size for faster response. See the JSON Restrictor documentation for more details.",
+      "group": "serpapi_parameters"
+    }
+  }
+}
